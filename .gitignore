@@ -21,3 +21,17 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+*storybook.log
+storybook-static
+
+node_modules
+.git
+.gitignore
+Dockerfile
+npm-debug.log
+.storybook
+src/**/*.stories.tsx
+src/**/*.stories.js
+src/stories
+storybook-static

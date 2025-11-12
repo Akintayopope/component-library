@@ -1,3 +1,63 @@
+# UI Component Library (React + Storybook)
+
+This project is a reusable UI Component Library built with **React**, **TypeScript**, **Styled-Components**, and **Storybook**. It demonstrates component design, documentation, testing, and Docker deployment.
+
+## Available Scripts
+
+### `npm start`
+
+Runs the app in development mode.
+Open **http://localhost:3000** in your browser.
+
+### `npm run storybook`
+
+Runs Storybook to preview UI components in isolation.
+Open **http://localhost:6006**
+
+### `npm test`
+
+Runs unit tests for the components.
+
+### `npm run build`
+
+Creates a production build inside the `/build` folder.
+
+---
+
+## Run the Application on **http://127.0.0.1:8083/** (Docker)
+
+This project includes a production-ready Docker configuration.
+
+### Build Docker Image
+
+```bash
+docker build -t popoola_akintayo_coding_assignment12 .
+```
+
+### Run Docker Container
+
+```bash
+docker run -d -p 8083:80 popoola_akintayo_coding_assignment12
+```
+
+### Open App
+
+Open in browser:
+
+- **http://localhost:8083**
+- (or **http://127.0.0.1:8083**)
+
+---
+
+## Components Included
+
+Category | Components
+Forms | Button, Label, Text Input, Dropdown, Radio Button
+Media | Image, Hero Banner, Card
+Tables | Table, TableHeader, TableRow, TableCell, TableFooter
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -44,3 +104,7 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+```
+
+```
