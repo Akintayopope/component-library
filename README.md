@@ -1,110 +1,105 @@
-# UI Component Library (React + Storybook)
+# This project extends the reusable UI Component Library built with React, TypeScript, Styled-Components, and Storybook.
 
-This project is a reusable UI Component Library built with **React**, **TypeScript**, **Styled-Components**, and **Storybook**. It demonstrates component design, documentation, testing, and Docker deployment.
+Assignment 13 adds automated code quality checks, Husky pre-commit validation, and a GitHub Actions CI pipeline.
 
 ## Available Scripts
 
-### `npm start`
+# npm start
 
 Runs the app in development mode.
-Open **http://localhost:3000** in your browser.
+Open http://localhost:3000 in your browser.
 
-### `npm run storybook`
+# npm run storybook
 
 Runs Storybook to preview UI components in isolation.
-Open **http://localhost:6006**
+Open http://localhost:6006
 
-### `npm test`
+# npm test
 
-Runs unit tests for the components.
+Runs unit tests for all reusable UI components.
 
-### `npm run build`
+# npm run build
 
-Creates a production build inside the `/build` folder.
+Creates a production build inside the /build folder.
 
----
+# npm run lint
 
-## Run the Application on **http://127.0.0.1:8083/** (Docker)
+Runs ESLint code-quality checks.
 
-This project includes a production-ready Docker configuration.
+# npm run prettier:check
 
-### Build Docker Image
+Checks formatting using Prettier.
 
-```bash
-docker build -t popoola_akintayo_coding_assignment12 .
-```
+# npm run prettier:write
 
-### Run Docker Container
-
-```bash
-docker run -d -p 8083:80 popoola_akintayo_coding_assignment12
-```
-
-### Open App
-
-Open in browser:
-
-- **http://localhost:8083**
-- (or **http://127.0.0.1:8083**)
+Automatically formats source files.
 
 ---
+
+## Run the Application on http://127.0.0.1:8018/
+
+# Docker (Production Build)
+
+# Build Docker Image
+
+docker build -t popoola_akintayo_coding_assignment13 .
+
+# Run Docker Container
+
+docker run -d -p 8018:80 popoola_akintayo_coding_assignment13
+
+# Open App
+
+http://localhost:8018
+
+http://127.0.0.1:8018
 
 ## Components Included
 
-Category | Components
-Forms | Button, Label, Text Input, Dropdown, Radio Button
-Media | Image, Hero Banner, Card
-Tables | Table, TableHeader, TableRow, TableCell, TableFooter
+# Category | # Components
 
----
+Forms → Button, Label, Text Input, Dropdown, Radio Button
+Media → Image, Hero Banner, Card
+Tables → Table, TableHeader, TableRow, TableCell, TableFooter
 
-# Getting Started with Create React App
+## Code Quality & Automation (Assignment 13 Requirements)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Husky Pre-Commit Checks
 
-## Available Scripts
+Every commit triggers:
 
-In the project directory, you can run:
+npm run lint
 
-### `npm start`
+npm run prettier:check
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+npm test -- --watchAll=false
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+If any step fails, the commit is blocked.
 
-### `npm test`
+# GitHub Actions CI Workflow
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+GitHub Actions runs the same checks on every push or pull request.
 
-### `npm run build`
+It performs:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Dependency installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+ESLint
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Prettier check
 
-### `npm run eject`
+Tests
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Production build
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+If any step fails → workflow fails.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Required Naming Conventions
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+# Docker Working Directory
 
-## Learn More
+popoola_akintayo_ui_garden_build_checks
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# Docker Image/Container Name
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-```
-
-```
+popoola_akintayo_coding_assignment13
