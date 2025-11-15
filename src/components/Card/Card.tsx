@@ -1,6 +1,6 @@
-import React from "react";
-import styled from "styled-components";
-import type { CardProps } from "./Card.types";
+import React from 'react';
+import styled from 'styled-components';
+import type { CardProps } from './Card.types';
 
 const Wrapper = styled.article<{ disabled?: boolean }>`
   display: flex;
@@ -13,16 +13,18 @@ const Wrapper = styled.article<{ disabled?: boolean }>`
   overflow: hidden;
   background: #ffffff;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
-  transition: transform 120ms ease, box-shadow 120ms ease;
-  cursor: ${({ disabled }) => (disabled ? "not-allowed" : "pointer")};
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease;
+  cursor: ${({ disabled }) => (disabled ? 'not-allowed' : 'pointer')};
   opacity: ${({ disabled }) => (disabled ? 0.6 : 1)};
 
   &:hover {
-    transform: ${({ disabled }) => (disabled ? "none" : "translateY(-2px)")};
+    transform: ${({ disabled }) => (disabled ? 'none' : 'translateY(-2px)')};
     box-shadow: ${({ disabled }) =>
       disabled
-        ? "0 6px 18px rgba(0,0,0,0.06)"
-        : "0 10px 24px rgba(0,0,0,0.10)"};
+        ? '0 6px 18px rgba(0,0,0,0.06)'
+        : '0 10px 24px rgba(0,0,0,0.10)'};
   }
 `;
 
@@ -59,13 +61,13 @@ export const Card: React.FC<CardProps> = ({
   return (
     <Wrapper
       disabled={disabled}
+      data-disabled={disabled} // ✔ replaces aria-disabled
       onClick={() => {
         if (!disabled && onClick) onClick();
       }}
-      aria-disabled={disabled}
       role="article"
     >
-      {imageSrc && <Img src={imageSrc} alt={title || "Card image"} />}
+      {imageSrc && <Img src={imageSrc} alt={title || 'Card image'} />}
       <Body>
         {title && <Title>{title}</Title>}
         {subtitle && <Subtitle>{subtitle}</Subtitle>}

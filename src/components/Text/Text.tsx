@@ -1,6 +1,6 @@
-import React from "react";
-import styled from "styled-components";
-import { TextInputProps } from "./Text.types";
+import React from 'react';
+import styled from 'styled-components';
+import { TextInputProps } from './Text.types';
 
 const Wrapper = styled.div`
   display: flex;
@@ -23,9 +23,9 @@ const StyledInput = styled.input<{ $disabled?: boolean }>`
   border-radius: 6px;
   outline: none;
   width: 100%;
-  background: ${({ $disabled }) => ($disabled ? "#e5e7eb" : "white")};
-  color: ${({ $disabled }) => ($disabled ? "#6b7280" : "inherit")};
-  cursor: ${({ $disabled }) => ($disabled ? "not-allowed" : "text")};
+  background: ${({ $disabled }) => ($disabled ? '#e5e7eb' : 'white')};
+  color: ${({ $disabled }) => ($disabled ? '#6b7280' : 'inherit')};
+  cursor: ${({ $disabled }) => ($disabled ? 'not-allowed' : 'text')};
 
   &:focus {
     border-color: #2563eb;
@@ -39,8 +39,8 @@ const StyledInput = styled.input<{ $disabled?: boolean }>`
 export const TextInput: React.FC<TextInputProps> = ({
   label,
   disabled = false,
-  placeholder = "Enter text",
-  id = "text-input-" + Math.random().toString(36).slice(2, 8),
+  placeholder = 'Enter text',
+  id = 'text-input-' + Math.random().toString(36).slice(2, 8),
   value,
   onChange,
 }) => {

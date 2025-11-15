@@ -2,6 +2,7 @@
   "name": "component-library",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
@@ -63,6 +64,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-storybook": "^10.0.6",
+    "husky": "^9.1.7",
     "prettier": "^3.6.2",
     "prop-types": "^15.8.1",
     "storybook": "^10.0.7",

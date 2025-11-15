@@ -1,22 +1,22 @@
-import React from "react";
-import "./App.css";
-import productImg from "./assets/images/product.jpg";
+import React from 'react';
+import './App.css';
+import productImg from './assets/images/product.jpg';
 
-import { Button } from "./components/Button";
-import { Label } from "./components/Label";
-import { TextInput } from "./components/Text";
-import { Dropdown } from "./components/Dropdown";
-import { Radio } from "./components/Radio";
-import { Image } from "./components/Image";
-import { Hero } from "./components/Hero";
-import { Card } from "./components/Card";
+import { Button } from './components/Button';
+import { Label } from './components/Label';
+import { TextInput } from './components/Text';
+import { Dropdown } from './components/Dropdown';
+import { Radio } from './components/Radio';
+import { Image } from './components/Image';
+import { Hero } from './components/Hero';
+import { Card } from './components/Card';
 import {
   Table,
   TableHeader,
   TableRow,
   TableCell,
   TableFooter,
-} from "./components/Table";
+} from './components/Table';
 
 function App() {
   return (
@@ -52,7 +52,7 @@ function App() {
         <div className="preview-group">
           <Dropdown
             label="Select Country"
-            options={["Canada", "Nigeria", "USA"]}
+            options={['Canada', 'Nigeria', 'USA']}
           />
         </div>
 
@@ -85,14 +85,14 @@ function App() {
       <h2>Image Component</h2>
       <Card title="Featured Product">
         <Image src={productImg} alt="Product Display" width="200px" />
-        <p style={{ marginTop: "8px" }}>Modern Wireless Headphones</p>
+        <p style={{ marginTop: '8px' }}>Modern Wireless Headphones</p>
       </Card>
 
       <div className="section">
         <h2>Table Component</h2>
 
         <Table>
-          <TableHeader columns={["Name", "Role"]} />
+          <TableHeader columns={['Name', 'Role']} />
           <tbody>
             <TableRow>
               <TableCell>John</TableCell>
@@ -107,7 +107,7 @@ function App() {
         </Table>
       </div>
 
-      <div style={{ textAlign: "center", padding: "30px", color: "#555" }}>
+      <div style={{ textAlign: 'center', padding: '30px', color: '#555' }}>
         © {new Date().getFullYear()} Akintayo UI Library — Built with React &
         Storybook
       </div>

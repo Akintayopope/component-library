@@ -1,6 +1,6 @@
-import React from "react";
-import styled from "styled-components";
-import type { HeaderProps } from "../Table.types";
+import React from 'react';
+import styled from 'styled-components';
+import type { HeaderProps } from '../Table.types';
 
 const Th = styled.th`
   padding: 12px;

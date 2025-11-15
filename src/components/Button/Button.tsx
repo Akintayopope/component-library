@@ -1,5 +1,5 @@
-import React from "react";
-import styled from "styled-components";
+import React from 'react';
+import styled from 'styled-components';
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   label: string;
@@ -13,12 +13,12 @@ const StyledButton = styled.button<{ $disabled?: boolean }>`
   font-size: 16px;
   font-weight: 600;
   color: white;
-  background: ${({ $disabled }) => ($disabled ? "#c9cdd3" : "#2563eb")};
-  cursor: ${({ $disabled }) => ($disabled ? "not-allowed" : "pointer")};
+  background: ${({ $disabled }) => ($disabled ? '#c9cdd3' : '#2563eb')};
+  cursor: ${({ $disabled }) => ($disabled ? 'not-allowed' : 'pointer')};
   transition: all 0.2s ease-in-out;
 
   &:hover {
-    background: ${({ $disabled }) => ($disabled ? "#c9cdd3" : "#1e40af")};
+    background: ${({ $disabled }) => ($disabled ? '#c9cdd3' : '#1e40af')};
   }
 `;
 

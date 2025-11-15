@@ -1,6 +1,6 @@
-import React from "react";
-import styled from "styled-components";
-import { RadioProps } from "./Radio.types";
+import React from 'react';
+import styled from 'styled-components';
+import { RadioProps } from './Radio.types';
 
 const Wrapper = styled.label`
   display: flex;
@@ -14,7 +14,7 @@ const Input = styled.input<{ $disabled?: boolean }>`
   height: 18px;
   accent-color: #2563eb;
   opacity: ${({ $disabled }) => ($disabled ? 0.6 : 1)};
-  cursor: ${({ $disabled }) => ($disabled ? "not-allowed" : "pointer")};
+  cursor: ${({ $disabled }) => ($disabled ? 'not-allowed' : 'pointer')};
 `;
 
 export const Radio: React.FC<RadioProps> = ({

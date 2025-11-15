@@ -1,8 +1,8 @@
-import "@testing-library/jest-dom";
-import { render, screen } from "@testing-library/react";
-import { Table } from "./Table";
+import '@testing-library/jest-dom';
+import { render, screen } from '@testing-library/react';
+import { Table } from './Table';
 
-test("renders table", () => {
+test('renders table', () => {
   render(
     <Table>
       <tbody>
@@ -10,12 +10,12 @@ test("renders table", () => {
           <td>Test</td>
         </tr>
       </tbody>
-    </Table>
+    </Table>,
   );
-  expect(screen.getByText("Test")).toBeInTheDocument();
+  expect(screen.getByText('Test')).toBeInTheDocument();
 });
 
-test("disabled table has opacity", () => {
+test('disabled table has opacity', () => {
   const { container } = render(
     <Table disabled>
       <tbody>
@@ -23,8 +23,8 @@ test("disabled table has opacity", () => {
           <td>Disabled</td>
         </tr>
       </tbody>
-    </Table>
+    </Table>,
   );
-  const table = container.querySelector("table");
-  expect(table).toHaveStyle("opacity: 0.6");
+  const table = container.querySelector('table');
+  expect(table).toHaveStyle('opacity: 0.6');
 });

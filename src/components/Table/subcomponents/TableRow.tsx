@@ -1,6 +1,6 @@
-import React from "react";
-import styled from "styled-components";
-import type { RowProps } from "../Table.types";
+import React from 'react';
+import styled from 'styled-components';
+import type { RowProps } from '../Table.types';
 
 const Tr = styled.tr`
   &:nth-child(even) {
